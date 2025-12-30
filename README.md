@@ -3,6 +3,7 @@
 A clean, scalable starter template for building modern React applications using **Vite** and **TypeScript**.
 
 This template is designed to be:
+
 - simple to start
 - easy to scale
 - opinionated enough to stay clean
@@ -77,9 +78,8 @@ src/
 
 - Global types live in types
 
-- Absolute imports via @/ 
-
-    - Exemple : `import Header from "@/components/Header";`
+- Absolute imports via @/
+  - Exemple : `import Header from "@/components/Header";`
 
 &nbsp;
 
@@ -102,7 +102,7 @@ Create a `.env` file based on the example:
 cp .env.example .env
 ```
 
-Exemple: 
+Exemple:
 
 ```env
 VITE_APP_NAME=MyApp
